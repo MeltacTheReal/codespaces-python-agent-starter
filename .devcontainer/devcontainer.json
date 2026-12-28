@@ -1,6 +1,6 @@
 {
   "name": "Python Beginner Agent",
-  "image": "https://microsoft.com",
+  "image": "python:3.12",
   "customizations": {
     "vscode": {
       "extensions": [
