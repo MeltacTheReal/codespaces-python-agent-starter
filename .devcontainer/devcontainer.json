@@ -1,0 +1,12 @@
+{
+  "name": "Python Beginner Agent",
+  "image": "https://microsoft.com",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "saoudrizwan.claude-dev"
+      ]
+    }
+  }
+}
