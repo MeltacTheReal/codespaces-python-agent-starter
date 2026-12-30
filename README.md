@@ -1,47 +1,55 @@
-# codespaces-python-agent-starter
-Template for using Codespaces with Python and Cline extension for Agentic Coding
+# 🐍 Willkommen in deiner Python- & KI-Programmierumgebung!
 
-# 🐍 Welcome to Your Python & AI Coding Workspace!
+Alles, was du brauchst, ist bereits fertig in deinem Browser eingerichtet – es sind keine Downloads oder Installationen nötig.
 
-Everything you need is already set up in your browser—no downloads or installations required.
-
-## Step 1: Run Your First Python Script (30 Seconds)
-1. In the file list on the left, click **`main.py`**.
-2. Click the **▶ Play button** in the top-right corner of the editor window.
-3. Look at the bottom panel (the Terminal)—you should see your first Python output appear!
+## Schritt 1: Dein erstes Python-Skript ausführen (30 Sekunden)
+1. Klicke in der Dateiliste auf der linken Seite auf **`main.py`**.
+2. Klicke oben rechts im Editor-Fenster auf den **▶ Play-Button**.
+3. Schaue unten in das Terminal-Fenster – dort erscheint jetzt deine erste Python-Ausgabe!
 
 ---
 
-## Step 2: Connect Your AI Coding Agent (2 Minutes)
-On the far-left vertical toolbar, click the **Cline robot icon** 🤖 to open your AI coding assistant. To power the agent, choose **Option A (Free)** or **Option B (Your Own Account)**:
+## Schritt 2: Deinen KI-Programmier-Assistenten verbinden (2 Minuten)
+Klicke ganz links in der vertikalen Symbolleiste auf das **Cline-Roboter-Symbol** 🤖, um deinen KI-Assistenten zu öffnen. Wähle nun **Option A (Kostenlos)** oder **Option B (Eigenes Konto)**:
 
-### Option A: Free AI Setup with OpenRouter (No Credit Card Needed)
-OpenRouter gives you free access to powerful coding models (up to 50 free requests/day) without requiring payment details.
-1. Go to [openrouter.ai](https://openrouter.ai/) and sign in with your Google or GitHub account.
-2. Go to [openrouter.ai/keys](https://openrouter.ai/keys), click **Create Key**, give it any name (e.g., `Python Class`), and **copy the key** (`sk-or-...`).
-3. Back in this editor, open **Cline** 🤖 on the left sidebar (click the **⚙ Settings gear** if you don't see the setup screen):
-   - **API Provider:** Select **`OpenRouter`**
-   - **OpenRouter API Key:** Paste your copied key
-   - **Model:** Search for **`openrouter/free`** (automatically picks an available free model that supports coding tools) or pick any model ending in **`:free`** (such as `z-ai/glm-5.3:free` or `nvidia/nemotron-3-ultra-550b-a55b:free`)
-4. Click **Done** (or **Save**).
+### Option A: Kostenloses KI-Setup mit OpenRouter (ohne Kreditkarte)
+OpenRouter bietet dir kostenlosen Zugriff auf leistungsstarke Programmier-Modelle (bis zu 50 kostenlose Anfragen pro Tag), ohne dass du Zahlungsdaten angeben musst.
+1. Gehe auf [openrouter.ai](https://openrouter.ai) und melde dich mit deinem Google- oder GitHub-Konto an.
+2. Öffne [openrouter.ai/keys](https://openrouter.ai), klicke auf **Create Key**, vergib einen beliebigen Namen (z. B. `Python Kurs`) und **kopiere den Schlüssel** (`sk-or-...`).
+3. Wechsle zurück in diesen Editor und öffne **Cline** 🤖 in der linken Seitenleiste (klicke oben im Cline-Fenster auf das **⚙ Zahnrad-Symbol**, falls die Startmaske nicht direkt erscheint):
+   - **API Provider:** Wähle **`OpenRouter`**
+   - **OpenRouter API Key:** Füge deinen kopierten Schlüssel ein
+   - **Model:** Suche nach **`openrouter/free`** (wählt automatisch ein verfügbares kostenloses Modell für dich aus) oder wähle ein beliebiges Modell, das auf **`:free`** endet
+4. Klicke auf **Done** (oder **Save**).
 
-### Option B: Use Your Own OpenAI or Anthropic Account
-*Note: Standard ChatGPT Plus or Claude Pro web subscriptions do not include API keys. Use this option only if you have an API key from [https://openai.com](https://openai.com) or [https://anthropic.com](https://anthropic.com).*
-1. In **Cline** 🤖 settings (⚙), change **API Provider** to **OpenAI** or **Anthropic**.
-2. Paste your API key and select your preferred model (e.g., `gpt-4o-mini` or `claude-sonnet-4-5`).
-3. Click **Done**.
-
----
-
-## Step 3: Build Something with Plain English!
-In the Cline chat box on the left, try typing a goal like:
-> *"Write a simple number guessing game in `main.py` and run it for me so I can play."*
-
-When Cline asks for permission to edit `main.py` or run a command in the terminal, click **Approve** (or **Save**) and watch your program come to life!
+### Option B: Eigenes OpenAI- oder Anthropic-Konto nutzen
+*Hinweis: Ein normales ChatGPT-Plus- oder Claude-Pro-Web-Abo enthält keine API-Schlüssel. Nutze diese Option nur, wenn du bereits einen API-Key von [https://openai.com](https://openai.com) oder [https://anthropic.com](https://anthropic.com) besitzt.*
+1. Öffne in **Cline** 🤖 die Einstellungen (⚙) und stelle den **API Provider** auf **OpenAI** oder **Anthropic**.
+2. Füge deinen API-Key ein und wähle dein gewünschtes Modell aus (z. B. `gpt-4o-mini` oder `claude-sonnet-4-5`).
+3. Klicke auf **Done**.
 
 ---
 
-## 💡 Quick Tips
-- **Closing your browser:** Your work saves automatically. To return later, go to [https://github.com](https://github.com) and click your workspace.
-- **Free tier limit:** OpenRouter's free models allow up to 20 requests/minute and 50 requests/day—plenty for a class session, though you may occasionally need to wait a few seconds if a free model is busy.
+## Schritt 3: Programmiere mit ganz normaler Sprache!
+Schreibe unten in das Cline-Chatfenster ein Ziel auf Deutsch oder Englisch, zum Beispiel:
+> *"Schreibe ein einfaches Zahlenratespiel in `main.py` und starte es im Terminal, damit ich es spielen kann."*
 
+### So arbeitet Cline mit dir zusammen (Der „Approve“-Button)
+* **Schrittweise Kontrolle:** Zu deiner Sicherheit fragt Cline jedes Mal um Erlaubnis, bevor es `main.py` ändert oder einen Befehl im Terminal ausführt. Klicke dann einfach auf **Approve** (bzw. **Save**), um den Schritt zuzulassen.
+* **Optionaler Schnellmodus:** Wenn du nicht jede Dateiänderung einzeln bestätigen möchtest, kannst du oben in der Cline-Chatleiste bei **Auto-approve** das Häkchen für **Read & Edit files** setzen (Terminal-Befehle bleiben zur Sicherheit trotzdem manuell).
+
+---
+
+## 💾 Schritt 4: Deine Arbeit dauerhaft auf GitHub speichern
+Beim Starten dieser Vorlage wurde automatisch eine **eigene, private Kopie** des Projekts in deinem persönlichen GitHub-Konto angelegt – Git ist bereits komplett für dich eingerichtet.
+
+So sicherst du deine Änderungen dauerhaft:
+1. Klicke ganz links in der Symbolleiste auf das **Source-Control-Symbol** (das Verzweigungs-Icon mit der kleinen Zahl).
+2. Gib oben im Textfeld eine kurze Notiz ein, was du gemacht hast (z. B. `Zahlenratespiel fertig`).
+3. Klicke auf den blauen Button **Commit** (bestätige bei Bedarf mit *Yes*) und anschliessend auf **Sync Changes** (oder **Push**).
+
+---
+
+## 💡 Kurze Tipps für den Alltag
+- **Pause machen & später weitermachen:** Deine Umgebung speichert Zwischenstände automatisch. Um später weiterzuarbeiten, öffne [https://github.com](https://github.com) und klicke auf deinen Workspace (nach 30 Minuten Inaktivität pausiert er automatisch, um dein kostenloses monatliches Zeitguthaben zu schonen).
+- **Kostenloses Limit bei OpenRouter:** Die kostenlosen Modelle erlauben bis zu 20 Anfragen pro Minute und 50 Anfragen pro Tag – falls ein kostenloses Modell kurz ausgelastet ist, warte einfach ein paar Sekunden und sende die Anfrage erneut.
