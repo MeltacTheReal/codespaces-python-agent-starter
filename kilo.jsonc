@@ -1,0 +1,10 @@
+{
+  // Der KI-Assistent fragt vor jeder Dateiänderung und jedem Terminal-Befehl nach.
+  // Wichtig: Hier niemals API-Schlüssel eintragen. Diese Datei wird auf GitHub gespeichert.
+  "$schema": "https://app.kilo.ai/config.json",
+  "permission": {
+    "read": "allow",
+    "edit": "ask",
+    "bash": "ask"
+  }
+}
