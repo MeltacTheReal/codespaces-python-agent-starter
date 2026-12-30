@@ -1,0 +1,7 @@
+# Zugangsdaten: dürfen nie auf GitHub landen
+.env
+kilo.json
+
+# Automatisch erzeugte Dateien
+__pycache__/
+.ipynb_checkpoints/
