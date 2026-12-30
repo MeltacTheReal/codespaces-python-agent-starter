@@ -1,11 +1,13 @@
 {
-  "name": "Python Beginner Agent",
-  "image": "python:3.12",
+  "name": "Vibe Coding 2.0 mit Python",
+  "image": "python:3.14",
+  "postCreateCommand": "pip install ipykernel",
   "customizations": {
     "vscode": {
       "extensions": [
         "ms-python.python",
-        "saoudrizwan.claude-dev"
+        "ms-toolsai.jupyter",
+        "kilocode.kilo-code"
       ]
     }
   }
