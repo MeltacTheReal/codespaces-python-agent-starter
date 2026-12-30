@@ -9,25 +9,19 @@ Alles, was du brauchst, ist bereits fertig in deinem Browser eingerichtet – es
 
 ---
 
-## Schritt 2: Deinen KI-Programmier-Assistenten verbinden (2 Minuten)
-Klicke ganz links in der vertikalen Symbolleiste auf das **Kilo-Code-Symbol**, um deinen KI-Assistenten zu öffnen. Falls Kilo dich beim ersten Start zur Anmeldung auffordert, öffne stattdessen die Einstellungen (⚙): Dort trägst du deinen eigenen Schlüssel ein. Wähle nun **Option A (Kostenlos)** oder **Option B (Eigenes Konto)**:
+## Schritt 2: Deinen KI-Assistenten starten (1 Minute)
+Klicke ganz links in der vertikalen Symbolleiste auf das **Kilo-Code-Symbol**. Du kannst sofort loslegen, ohne Anmeldung und ohne Schlüssel.
 
-### Option A: Kostenloses KI-Setup mit OpenRouter (ohne Kreditkarte)
-OpenRouter bietet dir kostenlosen Zugriff auf leistungsstarke Programmier-Modelle (bis zu 50 kostenlose Anfragen pro Tag), ohne dass du Zahlungsdaten angeben musst.
-1. Gehe auf [openrouter.ai](https://openrouter.ai) und melde dich mit deinem Google- oder GitHub-Konto an.
-2. Öffne [openrouter.ai/keys](https://openrouter.ai/keys), klicke auf **Create Key**, vergib einen beliebigen Namen (z. B. `Python Kurs`) und **kopiere den Schlüssel** (`sk-or-...`).
-3. Wechsle zurück in diesen Editor und öffne **Kilo Code** in der linken Seitenleiste:
-   - Klicke auf das **⚙ Zahnrad-Symbol** und öffne den Reiter **Providers**
-   - Klicke bei **OpenRouter** auf **Connect**, füge deinen kopierten Schlüssel ein und speichere
-4. Öffne im Chatfenster die **Modellauswahl**, tippe `free` ein und wähle ein Modell, das auf **`:free`** endet.
+1. Beim ersten Öffnen fragt Kilo, wie du arbeiten möchtest. Wähle **„Zuerst überprüfen“** (englisch: *Review first*). So siehst du jeden Schritt und entscheidest selbst, was geändert wird.
+2. Unter dem Chatfenster siehst du den Modus und das Modell. **Code** und **Auto Free** sind für den Anfang richtig:
+   - **Code:** Kilo schreibt und ändert Programme.
+   - **Ask:** Kilo beantwortet nur Fragen und ändert nichts.
 
-> 🔑 **Dein Schlüssel ist wie ein Passwort.** Füge ihn nur in den Kilo-Einstellungen ein, nie in eine Datei im Projekt oder in den Chat. Gib auch keine Firmen- oder Personendaten ein: Anbieter kostenloser Modelle können deine Eingaben speichern.
+> 🔔 **Unten rechts erscheinen Vorschläge?** Installiere nichts davon. Wähle *Don't show again* oder schliesse die Meldung mit **×**.
 
-### Option B: Eigenes OpenAI- oder Anthropic-Konto nutzen
-*Hinweis: Ein normales ChatGPT-Plus- oder Claude-Pro-Web-Abo enthält keine API-Schlüssel. Nutze diese Option nur, wenn du bereits einen API-Key von [https://openai.com](https://openai.com) oder [https://anthropic.com](https://anthropic.com) besitzt.*
-1. Öffne in **Kilo Code** die Einstellungen (⚙), gehe zum Reiter **Providers** und wähle **OpenAI** oder **Anthropic**.
-2. Füge deinen API-Key ein und speichere.
-3. Wähle im Chatfenster in der **Modellauswahl** dein gewünschtes Modell aus.
+> 🔒 **Nur Übungsdaten verwenden.** Anbieter kostenloser Modelle können deine Eingaben speichern. Gib deshalb keine Firmen- oder Personendaten und keine Passwörter ein.
+
+**Es kommt eine Fehlermeldung?** Sende deine Anfrage nochmals oder starte einen neuen Chat. Hilft das nicht, klicke auf den Modellnamen, tippe `free` ein und wähle ein anderes kostenloses Modell.
 
 ---
 
@@ -52,6 +46,28 @@ So sicherst du deine Änderungen dauerhaft:
 
 ---
 
+## 🔑 Für später: Eigenes KI-Modell verbinden (optional)
+Für den Anfang brauchst du das nicht. Es lohnt sich, wenn du ein bestimmtes Modell nutzen möchtest oder die kostenlosen Modelle von Kilo ausgelastet sind.
+
+### Option A: OpenRouter (kostenlos, ohne Kreditkarte)
+OpenRouter bietet dir viele Modelle zur Auswahl, darunter kostenlose (bis zu 50 Anfragen pro Tag).
+1. Gehe auf [openrouter.ai](https://openrouter.ai) und melde dich mit deinem Google- oder GitHub-Konto an.
+2. Öffne [openrouter.ai/keys](https://openrouter.ai/keys), klicke auf **Create Key**, vergib einen beliebigen Namen (z. B. `Python Kurs`) und **kopiere den Schlüssel** (`sk-or-...`).
+3. Wechsle zurück in diesen Editor und öffne **Kilo Code** in der linken Seitenleiste:
+   - Klicke auf das **⚙ Zahnrad-Symbol** und öffne den Reiter **Providers**
+   - Klicke bei **OpenRouter** auf **Connect**, füge deinen kopierten Schlüssel ein und speichere
+4. Öffne im Chatfenster die **Modellauswahl**, tippe `free` ein und wähle ein Modell, das auf **`:free`** endet.
+
+> 🔑 **Dein Schlüssel ist wie ein Passwort.** Füge ihn nur in den Kilo-Einstellungen ein, nie in eine Datei im Projekt oder in den Chat.
+
+### Option B: Eigenes OpenAI- oder Anthropic-Konto nutzen
+*Hinweis: Ein normales ChatGPT-Plus- oder Claude-Pro-Web-Abo enthält keine API-Schlüssel. Nutze diese Option nur, wenn du bereits einen API-Key von [https://openai.com](https://openai.com) oder [https://anthropic.com](https://anthropic.com) besitzt.*
+1. Öffne in **Kilo Code** die Einstellungen (⚙), gehe zum Reiter **Providers** und wähle **OpenAI** oder **Anthropic**.
+2. Füge deinen API-Key ein und speichere.
+3. Wähle im Chatfenster in der **Modellauswahl** dein gewünschtes Modell aus.
+
+---
+
 ## 💡 Kurze Tipps für den Alltag
 - **Pause machen & später weitermachen:** Deine Umgebung speichert Zwischenstände automatisch. Um später weiterzuarbeiten, öffne [https://github.com](https://github.com) und klicke auf deinen Workspace (nach 30 Minuten Inaktivität pausiert er automatisch, um dein kostenloses monatliches Zeitguthaben zu schonen).
-- **Kostenloses Limit bei OpenRouter:** Die kostenlosen Modelle erlauben bis zu 20 Anfragen pro Minute und 50 Anfragen pro Tag – falls ein kostenloses Modell kurz ausgelastet ist, warte einfach ein paar Sekunden und sende die Anfrage erneut.
+- **Kostenloses Limit:** Kostenlose Modelle sind begrenzt. Ist eines ausgelastet, warte kurz oder wähle ein anderes. Bei OpenRouter sind es bis zu 20 Anfragen pro Minute und 50 pro Tag.
